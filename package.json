@@ -1,0 +1,41 @@
+{
+  "name": "@lukaslabs/vibe-security-rls-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server exposing Lukas Labs' read-only Vibe-Code App Security & Supabase RLS Auditor powered by Apify Pay-Per-Event.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "lukaslabs-vibe-security-mcp": "./index.mjs"
+  },
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node ./index.mjs",
+    "test": "node --test test/mcp.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "supabase",
+    "rls",
+    "security",
+    "lovable",
+    "cursor",
+    "slopsquatting",
+    "apify"
+  ],
+  "author": "Lukas Labs <support@lukaslabs.top>",
+  "homepage": "https://lukaslabs.top/playground",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp.git"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "top.lukaslabs/vibe-security-rls-mcp",
+  "title": "Lukas Labs Vibe-Code Security & Supabase RLS MCP",
+  "description": "Read-only security & Supabase RLS auditor for Lovable, Bolt, Cursor & Next.js apps (zero-PII probes).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://lukaslabs.top/playground",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=lukaslabs/vibe-security-rls-auditor",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <YOUR_APIFY_TOKEN>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
