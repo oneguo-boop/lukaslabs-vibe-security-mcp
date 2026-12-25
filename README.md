@@ -1,5 +1,7 @@
 # Lukas Labs Vibe-Code App Security & Supabase RLS Auditor MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-oneguo-boop-lukaslabs-vibe-security-mcp-0c812912/badge.svg)](https://www.tensorblock.co/mcp/servers/github-oneguo-boop-lukaslabs-vibe-security-mcp-0c812912)
+
 Zero-dependency MIT MCP server exposing Lukas Labs' read-only **Vibe-Code App Security & Supabase RLS Auditor** (`lukaslabs/vibe-security-rls-auditor`) for **Claude Desktop, Cursor, Windsurf, Cline, and n8n**.
 
 - **Free Zero-Signup Browser Playground**: [https://oneguo-boop.github.io/lukaslabs-ecommerce-mcp/](https://oneguo-boop.github.io/lukaslabs-ecommerce-mcp/) · [https://lukaslabs.top/playground](https://lukaslabs.top/playground)
