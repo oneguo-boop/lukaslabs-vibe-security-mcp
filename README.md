@@ -1,10 +1,12 @@
 # Lukas Labs Vibe-Code App Security & Supabase RLS Auditor MCP
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-oneguo-boop-lukaslabs-vibe-security-mcp-0c812912/badge.svg)](https://www.tensorblock.co/mcp/servers/github-oneguo-boop-lukaslabs-vibe-security-mcp-0c812912)
+[![Lukas Labs Vibe-Security MCP server on Glama](https://glama.ai/mcp/servers/oneguo-boop/lukaslabs-vibe-security-mcp/badges/score.svg)](https://glama.ai/mcp/servers/oneguo-boop/lukaslabs-vibe-security-mcp)
 
 Zero-dependency MIT MCP server exposing Lukas Labs' read-only **Vibe-Code App Security & Supabase RLS Auditor** (`lukaslabs/vibe-security-rls-auditor`) for **Claude Desktop, Cursor, Windsurf, Cline, and n8n**.
 
-- **Free Zero-Signup Browser Playground**: [https://oneguo-boop.github.io/lukaslabs-ecommerce-mcp/](https://oneguo-boop.github.io/lukaslabs-ecommerce-mcp/) · [https://lukaslabs.top/playground](https://lukaslabs.top/playground)
+- **Free Zero-Signup Browser Playground (Main Site)**: [https://lukaslabs.top/playground?tab=rls](https://lukaslabs.top/playground?tab=rls) · [GitHub Pages Mirror](https://oneguo-boop.github.io/lukaslabs-ecommerce-mcp/)
+- **Glama MCP Listing & Inspector**: [glama.ai/mcp/servers/oneguo-boop/lukaslabs-vibe-security-mcp](https://glama.ai/mcp/servers/oneguo-boop/lukaslabs-vibe-security-mcp) (browse tools, inspect quality score, and test online via [MCP Inspector](https://glama.ai/mcp/inspector))
 - **Hosted Apify Actor**: [https://apify.com/lukaslabs/vibe-security-rls-auditor](https://apify.com/lukaslabs/vibe-security-rls-auditor)
 
 ## What It Audits (Strictly Read-Only, Zero PII Stored)
