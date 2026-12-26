@@ -8,7 +8,7 @@
     "url": "https://github.com/oneguo-boop/lukaslabs-vibe-security-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://lukaslabs.top/playground",
+  "websiteUrl": "https://lukaslabs.top/playground?tab=rls",
   "remotes": [
     {
       "type": "streamable-http",

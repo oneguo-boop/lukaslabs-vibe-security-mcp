@@ -11,6 +11,7 @@
   "files": [
     "index.mjs",
     "server.json",
+    "glama.json",
     "README.md",
     "LICENSE"
   ],
